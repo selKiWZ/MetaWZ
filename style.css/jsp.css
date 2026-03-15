@@ -1,0 +1,17 @@
+body{
+background:#0e0e0e;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.weapon{
+background:#1c1c1c;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+h1{
+color:#00ff88;
+}
